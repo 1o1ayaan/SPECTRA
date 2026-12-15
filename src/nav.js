@@ -1,0 +1,71 @@
+import {
+  ClipboardList,
+  LayoutDashboard,
+  FolderKanban,
+  History,
+  Bookmark,
+  Boxes,
+  Network,
+  Layers3,
+  Route,
+  Workflow,
+  Bug,
+  GitCompare,
+  Files,
+  Import,
+  Activity,
+  Trash2,
+  Settings2,
+} from 'lucide-react'
+export const groups = {
+  Workspace: [
+    ['overview', 'Overview', LayoutDashboard],
+    ['projects', 'Projects', FolderKanban],
+    ['assessments', 'Assessment History', History],
+    ['review', 'Report Review', ClipboardList],
+    ['bookmarks', 'Bookmarks', Bookmark],
+  ],
+  Intelligence: [
+    ['assets', 'Assets', Boxes],
+    ['subdomains', 'Subdomains', Network],
+    ['technologies', 'Technologies', Layers3],
+    ['endpoints', 'Endpoints', Route],
+    ['graph', 'Asset Graph', Workflow],
+  ],
+  Analysis: [
+    ['findings', 'Findings', Bug],
+    ['compare', 'Report Comparison', GitCompare],
+    ['reports', 'Report Library', Files],
+    ['import', 'Import Center', Import],
+  ],
+  Management: [
+    ['activity', 'Activity Logs', Activity],
+    ['trash', 'Trash', Trash2],
+    ['settings', 'Settings', Settings2],
+  ],
+}
+export const pages = Object.values(groups).flat()
+export const shortcuts = {
+  k: 'Search workspace',
+  p: 'Create project',
+  i: 'Import report',
+  h: 'Assessment history',
+  b: 'Toggle sidebar',
+  d: 'Switch theme',
+  ',': 'Settings',
+}
+export const defaults = {
+  name: 'Alex Morgan',
+  workspace: 'Demo Workspace',
+  theme: 'Dark',
+  accent: '#3ddc97',
+  size: 14,
+  density: 'Comfortable',
+  closed: [],
+  home: 'overview',
+  notify: true,
+  toast: true,
+  sound: false,
+  project: '',
+  avatar: '',
+}

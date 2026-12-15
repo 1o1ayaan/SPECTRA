@@ -1,0 +1,32 @@
+{
+  "assets": [
+    {
+      "name": "library.example.org",
+      "type": "Domain",
+      "tech": [{ "name": "Meridian UI", "category": "Interface", "version": "2.4" }],
+      "urls": [
+        {
+          "name": "https://library.example.org/catalog",
+          "method": "GET",
+          "status": 200,
+          "content": "text/html",
+          "notes": "Archived catalog record"
+        }
+      ]
+    },
+    { "name": "help.library.example.org", "type": "Subdomain" }
+  ],
+  "findings": [
+    {
+      "title": "Ownership review pending",
+      "asset": "library.example.org",
+      "severity": "Medium",
+      "status": "Under Review",
+      "description": "The archived inventory lists a team without a named owner.",
+      "evidence": "Register record LIB-031. Owner field is empty.",
+      "remediation": "Confirm a primary contact with the service team.",
+      "reference": "Library review handbook, section 2"
+    }
+  ]
+}
+

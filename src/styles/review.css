@@ -1,0 +1,77 @@
+.review form .search {
+  max-width: none;
+}
+.review form .search input {
+  font-family: 'JetBrains Mono Variable', monospace;
+}
+.reviewsteps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  overflow: hidden;
+}
+.reviewsteps button {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+  padding: 16px;
+  color: var(--secondary);
+  border-right: 1px solid var(--line);
+}
+.reviewsteps small {
+  grid-column: 1/-1;
+  font-family: 'JetBrains Mono Variable', monospace;
+  font-size: 0.78rem;
+}
+.reviewsteps b {
+  font-size: 1.24rem;
+  color: var(--text);
+}
+.reviewsteps button:last-child {
+  border-right: 0;
+}
+.reviewsteps button:hover {
+  background: var(--hover);
+}
+.reviewsteps button[aria-pressed='true'] {
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 7%, transparent);
+  box-shadow: inset 0 -2px var(--accent);
+}
+.review .panelhead .search {
+  max-width: 280px;
+}
+.review h2 {
+  overflow-wrap: anywhere;
+}
+@container (max-width:880px) {
+  .reviewsteps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .reviewsteps button {
+    padding: 12px;
+  }
+  .review form .search {
+    flex-basis: 100%;
+  }
+}
+@container (max-width:520px) {
+  .reviewsteps button {
+    grid-template-columns: 1fr auto;
+    font-size: 0.9rem;
+  }
+  .reviewsteps svg {
+    display: none;
+  }
+  .review .panelhead .search {
+    flex-basis: 100%;
+    max-width: none;
+  }
+  .review form .select {
+    max-width: 100%;
+  }
+  .review .head .btn {
+    padding-inline: 9px;
+  }
+}

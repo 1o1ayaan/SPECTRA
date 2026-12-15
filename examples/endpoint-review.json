@@ -1,0 +1,28 @@
+{
+  "assets": [
+    {
+      "name": "library.example.org",
+      "type": "Domain",
+      "urls": [{ "name": "https://library.example.org/catalog", "method": "GET", "status": 200 }]
+    },
+    {
+      "name": "archive.library.example.org",
+      "type": "Subdomain",
+      "urls": [
+        {
+          "name": "https://archive.library.example.org/records",
+          "method": "GET",
+          "status": 200,
+          "undocumented": true
+        },
+        {
+          "name": "https://archive.library.example.org/summary",
+          "method": "GET",
+          "status": 200,
+          "jsSecretReported": true
+        }
+      ]
+    },
+    { "name": "192.0.2.55", "type": "IP address" }
+  ]
+}
